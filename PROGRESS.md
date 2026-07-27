@@ -2,7 +2,7 @@
 
 | Day    | Topic          | Status |
 | ------ | -------------- | ------ |
-| Day 1  | Introduction   | ⏳      |
+| Day 0  | Installation   | ✅      |
 
 
 **Legend**
