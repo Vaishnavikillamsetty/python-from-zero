@@ -1,61 +1,37 @@
-# 🐍 Python From Zero
+# Python From Zero
 
-> Learn Python from **absolute beginner to advanced** by following my daily learning journey.
+My notes, examples and exercises as I learn Python from the basics to advanced topics, a little every day.
 
-Welcome! 👋
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-This repository documents everything I learn while mastering Python from scratch. Every day, I dedicate **30–60 minutes** to learning Python, practicing coding, solving exercises, and building projects. Each day's learning is organized into its own folder (e.g., `Day-01`, `Day-02`, `Day-03`, ...) so you can easily follow my progress from the very beginning.
+Each day has its own folder, so you can follow along from the start.
 
----
+## Contents
 
-## 🎯 Goals
+| Day | Topic | Files |
+| --- | --- | --- |
+| 0 | Setting up Python | [Installation guide](Day-0/INSTALLATION_GUIDE.md) |
+| 1 | What is Python? | [Overview](Day-1/README.md), [notes](Day-1/NOTES.md), [example](Day-1/example.py) |
 
-* Learn Python from beginner to advanced
-* Study consistently every day
-* Build real-world projects
-* Improve problem-solving skills
-* Document everything I learn
-* Create a free resource for beginners
+- [Roadmap](ROADMAP.md): every topic I plan to cover, from the basics to databases, APIs and machine learning
+- [Progress](PROGRESS.md): what I have finished so far
 
----
+## Run an example
 
-## 📚 Repository Guide
+Install Python with the [installation guide](Day-0/INSTALLATION_GUIDE.md), then:
 
-| File                     | Description                      |
-| ------------------------ | -------------------------------- |
-| `ROADMAP.md`             | Complete Python learning roadmap |
-| `PROGRESS.md`            | Daily learning progress          |
-| `PROJECTS.md`            | Python projects to build         |
-| `CHEATSHEET.md`          | Quick syntax reference           |
-
----
-
-## 📁 Daily Learning Structure
-
-Every day's work is stored in a separate folder.
-
-```text
-Day-01/
-Day-02/
-Day-03/
-...
+```bash
+git clone https://github.com/Vaishnavikillamsetty/python-from-zero.git
+cd python-from-zero
+python Day-1/example.py
 ```
 
-Each daily folder may include:
+## Goals
 
-* 📘 Notes
-* 💻 Code Examples
-* 📝 Exercises
-* 🎯 Assignments
-* ❓ Interview Questions
-* 🚀 Mini Project (when applicable)
+- Study for 30 to 60 minutes a day
+- Practice with exercises and small projects
+- Explain each topic simply enough to help other beginners
 
-This organization makes it easy to track my progress and revisit any topic at any time.
+## Author
 
----
-
-## ⭐ If this repository helps you
-
-If you find this repository useful, consider giving it a ⭐. It motivates me to keep learning, documenting, and sharing my journey.
-
-Happy Learning! 🚀
+Written by [Vaishnavi Killamsetty](https://github.com/Vaishnavikillamsetty).
